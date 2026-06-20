@@ -1,0 +1,302 @@
+{
+  "institucion": "Universidad de la República - Facultad de Ingeniería",
+  "carrera": "Ingeniería en Computación",
+  "tipo_documento": "Objetivos curriculares generados",
+  "nota": "Los siguientes objetivos curriculares son una elaboración inventada y no oficial. Fueron redactados tomando como referencia el estilo de programas de unidades curriculares de Facultad de Ingeniería, con objetivos generales, capacidades esperadas y aporte al trayecto formativo.",
+  "materias": [
+    {
+      "unidad_curricular": "TEORÍA DE JUEGOS",
+      "objetivo_curricular": [
+        "La unidad curricular tiene como objetivo introducir al estudiante en el análisis formal de situaciones de decisión estratégica, en las que los resultados dependen no solo de las acciones propias, sino también de las decisiones tomadas por otros agentes. Se busca que el estudiante comprenda los conceptos fundamentales de juego, jugador, estrategia, utilidad, información, racionalidad y equilibrio, y que pueda utilizarlos para modelar problemas donde existen intereses comunes, conflictos, competencia o cooperación.",
+        "Desde el punto de vista curricular, la asignatura aporta herramientas para razonar sobre sistemas complejos en los que intervienen múltiples actores, como mercados, redes, protocolos, subastas, negociación, seguridad informática y sistemas multiagente. Al finalizar el curso, se espera que el estudiante sea capaz de formular modelos simples de interacción estratégica, analizar equilibrios, interpretar incentivos y evaluar el impacto de diferentes reglas de decisión sobre el comportamiento global del sistema."
+      ]
+    },
+    {
+      "unidad_curricular": "CALCULO DIF. E INTEGRAL EN UNA VARIABLE",
+      "objetivo_curricular": [
+        "La unidad curricular tiene como objetivo presentar los fundamentos del cálculo diferencial e integral para funciones de una variable real, desarrollando en el estudiante la capacidad de comprender y utilizar conceptos como límite, continuidad, derivada, integral, sucesiones y series. Se busca que estos conceptos no sean abordados únicamente como técnicas de cálculo, sino como herramientas para representar, estudiar y resolver problemas donde aparecen variación, acumulación, aproximación y cambio.",
+        "En el marco de la formación en ingeniería, esta asignatura cumple un rol básico en la construcción del razonamiento matemático necesario para cursos posteriores. Al finalizar el curso, se espera que el estudiante pueda analizar funciones, interpretar gráficamente resultados, resolver problemas de optimización elemental, calcular áreas y acumulaciones, y aplicar el cálculo a modelos simples provenientes de la física, la economía, la computación y otras áreas de la ingeniería."
+      ]
+    },
+    {
+      "unidad_curricular": "CALCULO DIF. E INTEGRAL EN VARIAS VARIABLES",
+      "objetivo_curricular": [
+        "La unidad curricular tiene como objetivo extender los conceptos del cálculo diferencial e integral al estudio de funciones de varias variables, incorporando nociones como derivadas parciales, gradiente, planos tangentes, extremos condicionados, integrales múltiples y campos vectoriales. Se busca que el estudiante pueda comprender fenómenos que dependen simultáneamente de varias magnitudes y que pueda representarlos mediante herramientas matemáticas adecuadas.",
+        "Desde el punto de vista curricular, el curso fortalece la capacidad de modelar sistemas multidimensionales, frecuentes en problemas de ingeniería, física, optimización, gráficos por computadora, aprendizaje automático y análisis de datos. Al finalizar la unidad curricular, se espera que el estudiante pueda interpretar superficies y regiones, resolver problemas de optimización con varias variables, calcular integrales dobles o triples y reconocer el significado geométrico y aplicado de las herramientas utilizadas."
+      ]
+    },
+    {
+      "unidad_curricular": "GEOMETRIA Y ALGEBRA LINEAL 1",
+      "objetivo_curricular": [
+        "La unidad curricular tiene como objetivo introducir al estudiante en los conceptos fundamentales de la geometría analítica y el álgebra lineal, incluyendo vectores, matrices, sistemas de ecuaciones lineales, espacios vectoriales, combinaciones lineales, independencia, bases y transformaciones lineales. Se busca que el estudiante desarrolle una primera aproximación al razonamiento algebraico abstracto y a su interpretación geométrica.",
+        "En la currícula de Ingeniería en Computación, esta asignatura proporciona herramientas esenciales para cursos posteriores vinculados a gráficos, optimización, aprendizaje automático, procesamiento de señales, simulación y análisis numérico. Al finalizar el curso, se espera que el estudiante pueda resolver sistemas lineales, manipular matrices, interpretar transformaciones geométricas y reconocer la utilidad del álgebra lineal como lenguaje común para representar problemas computacionales y de ingeniería."
+      ]
+    },
+    {
+      "unidad_curricular": "GEOMETRIA Y ALGEBRA LINEAL 2",
+      "objetivo_curricular": [
+        "La unidad curricular tiene como objetivo profundizar en el estudio de estructuras lineales, ampliando los conocimientos adquiridos previamente sobre espacios vectoriales, transformaciones lineales y matrices. Se abordan conceptos como valores y vectores propios, diagonalización, formas cuadráticas, productos internos y descomposiciones, buscando que el estudiante comprenda su significado algebraico, geométrico y computacional.",
+        "Desde el punto de vista curricular, esta materia consolida una base matemática indispensable para el análisis de sistemas complejos y para áreas avanzadas de la computación. Al finalizar el curso, se espera que el estudiante pueda aplicar técnicas de diagonalización, analizar transformaciones, trabajar con representaciones matriciales y reconocer la presencia del álgebra lineal en problemas de modelado, reducción de dimensionalidad, aprendizaje automático, gráficos y optimización."
+      ]
+    },
+    {
+      "unidad_curricular": "INT. A LA TEORIA DE LA INFORMACION",
+      "objetivo_curricular": [
+        "La unidad curricular tiene como objetivo introducir los conceptos básicos de la teoría de la información, entendida como el estudio matemático de la cuantificación, codificación, transmisión y compresión de información. Se busca que el estudiante comprenda nociones como entropía, información mutua, redundancia, codificación eficiente, canales de comunicación y límites teóricos de transmisión.",
+        "En el trayecto curricular de Ingeniería en Computación, la asignatura aporta una base conceptual relevante para áreas como comunicaciones, compresión de datos, criptografía, aprendizaje automático, recuperación de información y procesamiento de señales. Al finalizar el curso, se espera que el estudiante pueda analizar problemas simples de codificación y transmisión, interpretar medidas de información y reconocer cómo estas herramientas permiten estudiar sistemas computacionales donde los datos, el ruido y la incertidumbre cumplen un papel central."
+      ]
+    },
+    {
+      "unidad_curricular": "LOGICA",
+      "objetivo_curricular": [
+        "La unidad curricular tiene como objetivo brindar al estudiante herramientas formales para el análisis del razonamiento, la argumentación y la validez de proposiciones. Se introducen conceptos de lógica proposicional y lógica de predicados, tales como fórmulas, conectivos, cuantificadores, modelos, demostraciones, consecuencia lógica y satisfacibilidad, buscando que el estudiante pueda expresar enunciados de manera precisa y razonar sobre ellos rigurosamente.",
+        "Desde el punto de vista curricular, la lógica constituye una base fundamental para la computación teórica, la especificación de sistemas, la verificación de programas, las bases de datos, la inteligencia artificial y los lenguajes formales. Al finalizar la unidad curricular, se espera que el estudiante pueda construir demostraciones, detectar razonamientos inválidos, formalizar problemas en lenguaje lógico y comprender la utilidad de la lógica como herramienta de especificación y análisis en ingeniería."
+      ]
+    },
+    {
+      "unidad_curricular": "MATEMATICA DISCRETA 1",
+      "objetivo_curricular": [
+        "La unidad curricular tiene como objetivo introducir estructuras matemáticas discretas fundamentales para la formación en computación, tales como conjuntos, relaciones, funciones, inducción, recursión, conteo, grafos básicos y árboles. Se busca que el estudiante desarrolle habilidades de razonamiento formal y aprenda a trabajar con objetos matemáticos que aparecen naturalmente en algoritmos, estructuras de datos y modelos computacionales.",
+        "En la currícula, esta asignatura cumple un rol central como puente entre la matemática básica y la computación. Al finalizar el curso, se espera que el estudiante pueda formular y demostrar propiedades por inducción, analizar relaciones y funciones, resolver problemas simples de conteo, representar situaciones mediante grafos y utilizar estas herramientas como soporte para cursos posteriores de programación, algoritmos, lenguajes formales y bases de datos."
+      ]
+    },
+    {
+      "unidad_curricular": "MATEMATICA DISCRETA 2",
+      "objetivo_curricular": [
+        "La unidad curricular tiene como objetivo profundizar en el estudio de estructuras discretas y técnicas de razonamiento aplicadas a problemas computacionales. Se abordan contenidos como grafos, árboles, combinatoria avanzada, relaciones de recurrencia, estructuras algebraicas básicas y métodos de demostración, buscando que el estudiante amplíe su capacidad de modelar problemas mediante objetos discretos.",
+        "Desde el punto de vista curricular, la asignatura fortalece la base teórica necesaria para el diseño y análisis de algoritmos, la computación teórica, las redes, la optimización y la representación de estructuras complejas. Al finalizar el curso, se espera que el estudiante pueda identificar modelos discretos apropiados, resolver problemas de conteo y recurrencia, analizar propiedades de grafos y aplicar técnicas formales a situaciones propias de la ingeniería en computación."
+      ]
+    },
+    {
+      "unidad_curricular": "PROBABILIDAD Y ESTADISTICA",
+      "objetivo_curricular": [
+        "La unidad curricular tiene como objetivo introducir al estudiante en el modelado de fenómenos aleatorios y en el análisis de datos mediante herramientas probabilísticas y estadísticas. Se estudian conceptos como espacio muestral, eventos, variables aleatorias, distribuciones, esperanza, varianza, estimación, intervalos de confianza y pruebas de hipótesis, buscando que el estudiante comprenda cómo razonar en contextos de incertidumbre.",
+        "En el trayecto curricular de Ingeniería en Computación, esta materia resulta fundamental para áreas como aprendizaje automático, simulación, análisis de rendimiento, ciencia de datos, confiabilidad de sistemas y toma de decisiones. Al finalizar el curso, se espera que el estudiante pueda construir modelos probabilísticos simples, interpretar resultados estadísticos, evaluar evidencia empírica y aplicar métodos cuantitativos para analizar información proveniente de experimentos, mediciones o sistemas computacionales."
+      ]
+    },
+    {
+      "unidad_curricular": "FISICA 1",
+      "objetivo_curricular": [
+        "La unidad curricular tiene como objetivo presentar los principios fundamentales de la mecánica clásica, desarrollando en el estudiante la capacidad de modelar fenómenos físicos mediante conceptos como posición, velocidad, aceleración, fuerza, trabajo, energía, cantidad de movimiento y leyes de conservación. Se busca que el estudiante comprenda la relación entre formulación matemática, interpretación física y resolución de problemas.",
+        "Desde el punto de vista curricular, la asignatura contribuye a la formación básica del ingeniero al fortalecer el pensamiento analítico y la capacidad de representar fenómenos reales mediante modelos idealizados. Al finalizar el curso, se espera que el estudiante pueda plantear ecuaciones de movimiento, interpretar resultados físicos, resolver problemas de dinámica y reconocer la importancia del modelado físico en la ingeniería y en la comprensión de sistemas tecnológicos."
+      ]
+    },
+    {
+      "unidad_curricular": "PROGRAMACION FUNCIONAL",
+      "objetivo_curricular": [
+        "La unidad curricular tiene como objetivo introducir al estudiante en el paradigma de programación funcional, presentando una forma alternativa de diseñar programas basada en funciones, composición, recursión, inmutabilidad y evaluación de expresiones. Se busca que el estudiante comprenda la programación funcional no solo como una sintaxis distinta, sino como una manera de razonar sobre problemas y construir soluciones declarativas.",
+        "En la currícula de computación, la asignatura amplía el repertorio conceptual del estudiante y fortalece su capacidad de abstracción. Al finalizar el curso, se espera que pueda diseñar funciones de orden superior, utilizar recursión estructural, trabajar con tipos de datos algebraicos, razonar sobre propiedades de programas y trasladar ideas del paradigma funcional a otros contextos de desarrollo, favoreciendo soluciones más modulares, expresivas y verificables."
+      ]
+    },
+    {
+      "unidad_curricular": "PROGRAMACION 1",
+      "objetivo_curricular": [
+        "La unidad curricular tiene como objetivo introducir al estudiante en la resolución de problemas mediante programación, desarrollando habilidades básicas para diseñar algoritmos, expresarlos en un lenguaje de programación y verificar su funcionamiento. Se trabajan conceptos como variables, expresiones, estructuras de control, funciones, entrada y salida, arreglos y descomposición de problemas.",
+        "Desde el punto de vista curricular, esta materia constituye el primer contacto sistemático con la construcción de programas y con el pensamiento computacional. Al finalizar el curso, se espera que el estudiante pueda analizar problemas simples, proponer soluciones algorítmicas, escribir programas correctos y comprensibles, detectar errores básicos y adquirir hábitos iniciales de claridad, orden y prueba en el desarrollo de software."
+      ]
+    },
+    {
+      "unidad_curricular": "PROGRAMACION 2",
+      "objetivo_curricular": [
+        "La unidad curricular tiene como objetivo profundizar en el diseño de programas mediante el uso de estructuras de datos, abstracción, modularidad y manejo más elaborado de memoria y representación. Se busca que el estudiante comprenda cómo elegir estructuras adecuadas para resolver problemas, cómo separar interfaz e implementación y cómo razonar sobre el comportamiento de programas de mayor complejidad.",
+        "En la currícula, esta asignatura consolida la transición entre la programación introductoria y el desarrollo de soluciones más robustas. Al finalizar el curso, se espera que el estudiante pueda implementar y utilizar listas, pilas, colas, árboles u otras estructuras, analizar sus costos básicos, organizar programas en módulos, aplicar principios de abstracción y construir soluciones que sean correctas, mantenibles y eficientes para problemas de complejidad media."
+      ]
+    },
+    {
+      "unidad_curricular": "PROGRAMACION 3",
+      "objetivo_curricular": [
+        "La unidad curricular tiene como objetivo desarrollar competencias en programación orientada a objetos y en el diseño de sistemas de software de mayor escala. Se abordan conceptos como clases, objetos, encapsulamiento, herencia, polimorfismo, interfaces, manejo de excepciones y organización de responsabilidades, buscando que el estudiante pueda modelar dominios mediante estructuras de software adecuadas.",
+        "Desde el punto de vista curricular, la asignatura fortalece la capacidad de construir programas extensibles y mantenibles, acercando al estudiante a prácticas utilizadas en el desarrollo profesional. Al finalizar el curso, se espera que pueda diseñar jerarquías de clases, aplicar principios básicos de diseño, implementar sistemas con múltiples componentes y evaluar la calidad de una solución en términos de cohesión, acoplamiento, reutilización y claridad."
+      ]
+    },
+    {
+      "unidad_curricular": "PROGRAMACION 4",
+      "objetivo_curricular": [
+        "La unidad curricular tiene como objetivo consolidar conocimientos avanzados de programación y desarrollo de software, integrando técnicas, herramientas y criterios de diseño necesarios para construir aplicaciones más complejas. Se busca que el estudiante profundice en aspectos como arquitectura interna de programas, manejo de recursos, abstracciones avanzadas, reutilización, pruebas y calidad del código.",
+        "En el trayecto curricular, la materia cumple un rol de articulación entre los cursos básicos de programación y las asignaturas de ingeniería de software, sistemas y talleres. Al finalizar el curso, se espera que el estudiante pueda enfrentar problemas de desarrollo con mayor autonomía, seleccionar estrategias de implementación adecuadas, construir soluciones robustas y justificar decisiones técnicas considerando mantenibilidad, eficiencia, extensibilidad y claridad."
+      ]
+    },
+    {
+      "unidad_curricular": "TEORIA DE LENGUAJES",
+      "objetivo_curricular": [
+        "La unidad curricular tiene como objetivo presentar los fundamentos formales de los lenguajes, las gramáticas y los autómatas, mostrando su importancia para comprender qué puede ser reconocido, generado o computado por diferentes modelos. Se estudian lenguajes regulares, libres de contexto y otros modelos formales, junto con autómatas finitos, expresiones regulares, gramáticas y nociones básicas de decidibilidad.",
+        "Desde el punto de vista curricular, esta materia aporta una base teórica esencial para compiladores, procesamiento de texto, verificación, análisis sintáctico y computación teórica. Al finalizar el curso, se espera que el estudiante pueda clasificar lenguajes, construir autómatas y gramáticas, demostrar propiedades formales simples y comprender la relación entre modelos abstractos de cómputo y problemas prácticos de reconocimiento y procesamiento de lenguajes."
+      ]
+    },
+    {
+      "unidad_curricular": "PROGRAMACIÓN MASIVAMENTE PARALELA EN PROCESADORES GRÁFICOS (GPUS)",
+      "objetivo_curricular": [
+        "La unidad curricular tiene como objetivo introducir al estudiante en el diseño, implementación y análisis de programas que aprovechan arquitecturas de cómputo masivamente paralelo, especialmente procesadores gráficos. Se busca que comprenda el modelo de ejecución paralelo, la organización de hilos y bloques, la jerarquía de memoria, la sincronización y los factores que condicionan el rendimiento de una solución sobre GPU.",
+        "En la currícula de Ingeniería en Computación, la asignatura aporta herramientas relevantes para áreas donde el procesamiento intensivo de datos y la eficiencia computacional son centrales, como simulación, gráficos, aprendizaje automático, procesamiento de imágenes y cómputo científico. Al finalizar el curso, se espera que el estudiante pueda identificar problemas paralelizables, implementar kernels eficientes, analizar cuellos de botella y comparar soluciones secuenciales y paralelas desde una perspectiva técnica."
+      ]
+    },
+    {
+      "unidad_curricular": "ARQUITECTURA DE COMPUTADORAS",
+      "objetivo_curricular": [
+        "La unidad curricular tiene como objetivo presentar los fundamentos de la arquitectura y organización de computadoras, permitiendo que el estudiante comprenda cómo los programas son representados, ejecutados y soportados por el hardware. Se abordan temas como representación de datos, circuitos lógicos, memoria, procesador, conjunto de instrucciones, entrada y salida, interrupciones, pipeline y jerarquías de memoria.",
+        "Desde el punto de vista curricular, la asignatura conecta la programación con el funcionamiento físico y lógico de la máquina. Al finalizar el curso, se espera que el estudiante pueda explicar cómo se ejecutan instrucciones, cómo se representan enteros y reales, cómo interactúan procesador y memoria, cómo se organiza la entrada/salida y cómo las decisiones arquitectónicas impactan en el rendimiento, la eficiencia y las posibilidades de los sistemas computacionales."
+      ]
+    },
+    {
+      "unidad_curricular": "REDES DE COMPUTADORAS",
+      "objetivo_curricular": [
+        "La unidad curricular tiene como objetivo introducir los principios que permiten la comunicación entre sistemas computacionales, estudiando arquitecturas de red, protocolos, direccionamiento, transporte, control de errores, enrutamiento y servicios de aplicación. Se busca que el estudiante comprenda la organización por capas y el papel de cada componente en el intercambio confiable y eficiente de información.",
+        "En la currícula, la materia resulta fundamental para comprender la infraestructura sobre la que se apoyan los sistemas distribuidos, la web, los servicios en la nube y las aplicaciones modernas. Al finalizar el curso, se espera que el estudiante pueda analizar el funcionamiento de una red, interpretar protocolos, diagnosticar problemas básicos, comprender decisiones de diseño y reconocer aspectos de seguridad, rendimiento, escalabilidad y confiabilidad en comunicaciones digitales."
+      ]
+    },
+    {
+      "unidad_curricular": "SISTEMAS OPERATIVOS",
+      "objetivo_curricular": [
+        "La unidad curricular tiene como objetivo estudiar los sistemas operativos como administradores de recursos y como capa de abstracción entre el hardware y los programas de usuario. Se abordan conceptos como procesos, hilos, planificación, sincronización, memoria virtual, sistemas de archivos, entrada/salida, llamadas al sistema y protección.",
+        "Desde el punto de vista curricular, esta asignatura permite que el estudiante comprenda el comportamiento real de los programas en ejecución y los mecanismos que hacen posible la multiprogramación, la concurrencia y el aislamiento. Al finalizar el curso, se espera que pueda analizar problemas de sincronización, comprender la gestión de memoria y archivos, interpretar el rol del núcleo del sistema operativo y relacionar decisiones de diseño con rendimiento, seguridad y confiabilidad."
+      ]
+    },
+    {
+      "unidad_curricular": "CREDITOS POR REVALIDA",
+      "objetivo_curricular": [
+        "La acreditación por reválida tiene como objetivo reconocer aprendizajes, competencias o contenidos adquiridos previamente por el estudiante en otras unidades curriculares o trayectos formativos equivalentes. Se busca valorar la formación ya realizada y permitir su integración al plan de estudios cuando exista correspondencia académica suficiente con los objetivos de la carrera.",
+        "Desde el punto de vista curricular, este reconocimiento contribuye a una trayectoria formativa flexible y coherente, evitando duplicaciones innecesarias y facilitando la continuidad del estudiante dentro de la carrera. El objetivo es que los créditos revalidados representen saberes pertinentes para la formación en ingeniería, manteniendo la consistencia del perfil de egreso y el equilibrio entre áreas de conocimiento."
+      ]
+    },
+    {
+      "unidad_curricular": "APRENDIZAJE AUTOMATICO",
+      "objetivo_curricular": [
+        "La unidad curricular tiene como objetivo introducir los fundamentos conceptuales y metodológicos del aprendizaje automático, presentando técnicas que permiten construir modelos a partir de datos. Se busca que el estudiante comprenda los elementos centrales de un problema de aprendizaje, incluyendo datos, características, hipótesis, función de costo, entrenamiento, validación, generalización, sobreajuste y evaluación de desempeño.",
+        "En la currícula de Ingeniería en Computación, la asignatura aporta una base clave para el trabajo con sistemas inteligentes y análisis de datos. Al finalizar el curso, se espera que el estudiante pueda preparar datos, seleccionar modelos, entrenar algoritmos de clasificación, regresión o agrupamiento, evaluar resultados de forma crítica y reconocer las limitaciones técnicas, éticas y prácticas de las soluciones basadas en aprendizaje automático."
+      ]
+    },
+    {
+      "unidad_curricular": "FUNDAMENTOS DE BASES DE DATOS",
+      "objetivo_curricular": [
+        "La unidad curricular tiene como objetivo presentar los principios fundamentales para el diseño, implementación y uso de bases de datos, con énfasis en el modelo relacional. Se abordan temas como modelado conceptual, entidades y relaciones, normalización, álgebra relacional, SQL, restricciones de integridad, transacciones y nociones básicas de administración de datos.",
+        "Desde el punto de vista curricular, la asignatura proporciona herramientas esenciales para el desarrollo de sistemas de información y aplicaciones que requieren persistencia, consulta y gestión confiable de datos. Al finalizar el curso, se espera que el estudiante pueda diseñar esquemas de bases de datos, formular consultas, comprender restricciones, analizar redundancias y reconocer la importancia de la organización de datos en sistemas computacionales reales."
+      ]
+    },
+    {
+      "unidad_curricular": "RECUPERACION DE INF. Y RECOMEND. EN LA WEB (WIR)",
+      "objetivo_curricular": [
+        "La unidad curricular tiene como objetivo introducir técnicas y modelos para la recuperación, organización, búsqueda y recomendación de información en entornos web y grandes colecciones digitales. Se busca que el estudiante comprenda cómo representar documentos, consultas, usuarios e ítems, y cómo construir mecanismos capaces de ordenar o sugerir información relevante.",
+        "En el trayecto curricular, la materia conecta conceptos de bases de datos, aprendizaje automático, procesamiento de lenguaje natural y sistemas web. Al finalizar el curso, se espera que el estudiante pueda analizar modelos de ranking, evaluar sistemas de recuperación, comprender algoritmos de recomendación, trabajar con métricas de relevancia y reconocer desafíos asociados a escala, personalización, sesgos, privacidad y calidad de resultados."
+      ]
+    },
+    {
+      "unidad_curricular": "INT. A LA INGENIERIA DE SOFTWARE",
+      "objetivo_curricular": [
+        "La unidad curricular tiene como objetivo introducir al estudiante en los conceptos, procesos y prácticas fundamentales de la ingeniería de software, entendida como una disciplina orientada al desarrollo sistemático de productos de software de calidad. Se abordan temas como ciclo de vida, requisitos, diseño, arquitectura, implementación, verificación, validación, mantenimiento y gestión de proyectos.",
+        "Desde el punto de vista curricular, la asignatura permite que el estudiante amplíe su mirada desde la programación individual hacia el desarrollo organizado de sistemas en contextos reales. Al finalizar el curso, se espera que pueda comprender el rol de los distintos artefactos de un proyecto, participar en actividades de análisis y diseño, reconocer problemas frecuentes en el desarrollo de software y aplicar criterios básicos de calidad, comunicación y gestión."
+      ]
+    },
+    {
+      "unidad_curricular": "TALLER DE SISTEMAS EMPRESARIALES",
+      "objetivo_curricular": [
+        "La unidad curricular tiene como objetivo que el estudiante integre conocimientos técnicos y organizacionales para analizar, diseñar y desarrollar soluciones informáticas orientadas a procesos empresariales. Se busca trabajar sobre problemas cercanos a contextos reales, donde intervienen necesidades de gestión, integración de información, usuarios, reglas de negocio, restricciones tecnológicas y criterios de operación.",
+        "En la currícula, el taller promueve el aprendizaje activo y el trabajo en equipo, acercando al estudiante a dinámicas propias del desarrollo profesional. Al finalizar el curso, se espera que pueda relevar necesidades, interpretar procesos de negocio, proponer soluciones tecnológicas, construir prototipos o sistemas funcionales, documentar decisiones y comunicar resultados a actores técnicos y no técnicos."
+      ]
+    },
+    {
+      "unidad_curricular": "TALLER DE EVALUACION DE TECNOLOGIAS DE LA INF.",
+      "objetivo_curricular": [
+        "La unidad curricular tiene como objetivo desarrollar en el estudiante la capacidad de evaluar tecnologías de la información desde una perspectiva técnica, económica, organizacional y estratégica. Se busca que pueda identificar necesidades, comparar alternativas, analizar ventajas y limitaciones, estimar riesgos y fundamentar decisiones tecnológicas en función de un contexto determinado.",
+        "Desde el punto de vista curricular, el taller contribuye a formar profesionales capaces de tomar decisiones informadas y comunicar recomendaciones con claridad. Al finalizar el curso, se espera que el estudiante pueda elaborar criterios de evaluación, estudiar tecnologías emergentes o consolidadas, considerar costos de adopción, interoperabilidad, seguridad, mantenibilidad y escalabilidad, y presentar conclusiones mediante informes o exposiciones técnicas."
+      ]
+    },
+    {
+      "unidad_curricular": "PASANTIA (COMPUTACION)",
+      "objetivo_curricular": [
+        "La pasantía tiene como objetivo favorecer la inserción del estudiante en un entorno profesional vinculado a la computación, permitiendo la aplicación de conocimientos adquiridos durante la carrera en actividades concretas. Se busca que el estudiante participe en tareas técnicas reales, comprenda dinámicas de trabajo en organizaciones y desarrolle responsabilidad, autonomía y comunicación profesional.",
+        "Desde el punto de vista curricular, la pasantía articula la formación académica con la práctica laboral, contribuyendo al desarrollo de competencias que exceden lo estrictamente técnico. Al finalizar la experiencia, se espera que el estudiante pueda reflexionar sobre su desempeño, reconocer aprendizajes obtenidos en contexto, integrar conocimientos disciplinares y comprender mejor el rol profesional del ingeniero en computación."
+      ]
+    },
+    {
+      "unidad_curricular": "PROYECTO DE INGENIERIA DE SOFTWARE",
+      "objetivo_curricular": [
+        "La unidad curricular tiene como objetivo integrar los conocimientos adquiridos en ingeniería de software mediante la realización de un proyecto completo, desde la comprensión del problema hasta la entrega de una solución funcional. Se busca que el estudiante trabaje en equipo, releve requisitos, defina una arquitectura, planifique el desarrollo, implemente funcionalidades, realice pruebas y documente el producto construido.",
+        "En la currícula, esta asignatura cumple un rol integrador y profesionalizante, al aproximar al estudiante a situaciones similares a las de un proyecto real. Al finalizar el curso, se espera que pueda gestionar incertidumbre, coordinar tareas, tomar decisiones técnicas justificadas, comunicarse con distintos actores, evaluar la calidad de la solución y comprender la importancia de los procesos, la documentación y la validación en el desarrollo de software."
+      ]
+    },
+    {
+      "unidad_curricular": "TALLER DE PROGRAMACION",
+      "objetivo_curricular": [
+        "La unidad curricular tiene como objetivo consolidar y profundizar las habilidades prácticas de programación mediante la resolución intensiva de problemas y el desarrollo de soluciones concretas. Se busca que el estudiante fortalezca su capacidad para analizar enunciados, diseñar algoritmos, implementar programas, probar casos, depurar errores y mejorar la calidad de sus soluciones.",
+        "Desde el punto de vista curricular, el taller funciona como un espacio de práctica aplicada donde se integran conocimientos de programación, estructuras de datos y razonamiento algorítmico. Al finalizar el curso, se espera que el estudiante programe con mayor fluidez, adopte estrategias ordenadas de resolución, comunique decisiones de implementación y desarrolle autonomía frente a problemas nuevos o de dificultad incremental."
+      ]
+    },
+    {
+      "unidad_curricular": "INT. A LA INVESTIGACION DE OPERACIONES",
+      "objetivo_curricular": [
+        "La unidad curricular tiene como objetivo introducir modelos y métodos de investigación de operaciones para apoyar la toma de decisiones en sistemas donde existen recursos limitados, restricciones y objetivos a optimizar. Se busca que el estudiante comprenda cómo formular problemas de planificación, asignación, transporte, mezcla, flujo o gestión mediante modelos matemáticos adecuados.",
+        "En la formación del ingeniero en computación, la asignatura aporta herramientas para analizar problemas organizacionales, logísticos y computacionales desde una perspectiva cuantitativa. Al finalizar el curso, se espera que el estudiante pueda identificar variables de decisión, construir funciones objetivo y restricciones, interpretar soluciones, utilizar métodos básicos de resolución y reconocer el valor de los modelos de optimización en la toma de decisiones."
+      ]
+    },
+    {
+      "unidad_curricular": "FUNDAMENTOS DE OPTIMIZACION",
+      "objetivo_curricular": [
+        "La unidad curricular tiene como objetivo presentar los fundamentos matemáticos y computacionales de la optimización, abordando problemas en los que se busca maximizar o minimizar una función bajo determinadas condiciones. Se estudian conceptos como optimalidad, restricciones, convexidad, métodos analíticos y algoritmos básicos de solución, buscando que el estudiante comprenda tanto la formulación como la interpretación de resultados.",
+        "Desde el punto de vista curricular, la materia resulta relevante para aprendizaje automático, investigación de operaciones, análisis de datos, asignación de recursos, planificación y diseño de sistemas. Al finalizar el curso, se espera que el estudiante pueda formular problemas de optimización, distinguir distintos tipos de problemas, aplicar métodos apropiados y evaluar críticamente la calidad, viabilidad y sensibilidad de las soluciones obtenidas."
+      ]
+    },
+    {
+      "unidad_curricular": "SOCIOLOGÍA DE LA EMPRESA Y MANAGEMENT",
+      "objetivo_curricular": [
+        "La unidad curricular tiene como objetivo brindar al estudiante herramientas para comprender las organizaciones como sistemas sociales, en los que intervienen estructuras formales, relaciones de poder, cultura organizacional, comunicación, liderazgo, conflicto y procesos de cambio. Se busca que el estudiante amplíe su mirada sobre la empresa más allá de sus aspectos técnicos o económicos.",
+        "En la currícula de ingeniería, la asignatura contribuye a formar profesionales capaces de desempeñarse en contextos organizacionales complejos. Al finalizar el curso, se espera que el estudiante pueda analizar dinámicas empresariales, comprender el impacto de la tecnología sobre el trabajo, reconocer tensiones entre actores y participar de procesos de gestión con mayor sensibilidad social, comunicacional y organizacional."
+      ]
+    },
+    {
+      "unidad_curricular": "ADMINISTRACION GENERAL PARA INGENIEROS",
+      "objetivo_curricular": [
+        "La unidad curricular tiene como objetivo introducir conceptos fundamentales de administración aplicados al ejercicio profesional de la ingeniería. Se abordan funciones como planificación, organización, dirección y control, junto con nociones básicas de estrategia, operaciones, finanzas, recursos humanos y toma de decisiones en organizaciones.",
+        "Desde el punto de vista curricular, la materia busca que el estudiante comprenda el marco organizacional en el que suelen desarrollarse los proyectos tecnológicos y de ingeniería. Al finalizar el curso, se espera que pueda interpretar problemas de gestión, comprender indicadores básicos, analizar estructuras organizativas, participar en procesos de planificación y reconocer la importancia de la administración para convertir soluciones técnicas en resultados sostenibles."
+      ]
+    },
+    {
+      "unidad_curricular": "PRACTICA DE ADMINISTRACION PARA INGENIEROS",
+      "objetivo_curricular": [
+        "La unidad curricular tiene como objetivo aplicar herramientas de administración a situaciones prácticas vinculadas con organizaciones, proyectos y problemas reales o simulados de ingeniería. Se busca que el estudiante trabaje con casos, diagnósticos, análisis de alternativas y propuestas de acción, integrando conceptos administrativos con criterios técnicos y organizacionales.",
+        "En el trayecto curricular, la asignatura complementa la formación teórica en administración mediante una aproximación aplicada. Al finalizar el curso, se espera que el estudiante pueda analizar escenarios de gestión, elaborar recomendaciones, justificar decisiones, considerar restricciones de recursos y tiempos, y comunicar propuestas de forma clara, estructurada y orientada a la resolución de problemas."
+      ]
+    },
+    {
+      "unidad_curricular": "CIENCIA, TECNOLOGIA Y SOCIEDAD",
+      "objetivo_curricular": [
+        "La unidad curricular tiene como objetivo promover una reflexión crítica sobre las relaciones entre ciencia, tecnología y sociedad, considerando los impactos sociales, económicos, políticos, ambientales y culturales de la actividad científico-tecnológica. Se busca que el estudiante comprenda que la tecnología no es neutral ni aislada, sino que se desarrolla dentro de contextos históricos e institucionales específicos.",
+        "Desde el punto de vista curricular, la asignatura aporta una dimensión humanística y ética a la formación en ingeniería. Al finalizar el curso, se espera que el estudiante pueda analizar controversias tecnológicas, reconocer responsabilidades profesionales, interpretar el papel de la innovación en la sociedad y reflexionar sobre el impacto de las decisiones técnicas en distintos grupos, instituciones y territorios."
+      ]
+    },
+    {
+      "unidad_curricular": "ECONOMIA",
+      "objetivo_curricular": [
+        "La unidad curricular tiene como objetivo introducir conceptos básicos de economía que permitan comprender el comportamiento de agentes, mercados, empresas y sistemas económicos. Se abordan nociones como oferta, demanda, costos, producción, competencia, fallas de mercado, indicadores macroeconómicos, inflación, crecimiento y políticas económicas.",
+        "En la currícula de ingeniería, la materia aporta herramientas para interpretar el entorno económico en el que se desarrollan proyectos, empresas y decisiones tecnológicas. Al finalizar el curso, se espera que el estudiante pueda analizar problemas económicos simples, comprender restricciones de recursos, interpretar información macroeconómica básica y relacionar decisiones de ingeniería con costos, incentivos, productividad y contexto de mercado."
+      ]
+    },
+    {
+      "unidad_curricular": "POLITICAS CIENTIFICAS EN INF.Y COMP.",
+      "objetivo_curricular": [
+        "La unidad curricular tiene como objetivo analizar el desarrollo de políticas científicas y tecnológicas vinculadas a la informática y la computación, considerando el papel de las instituciones, la investigación, la innovación, la regulación y la producción de conocimiento. Se busca que el estudiante comprenda cómo se definen prioridades, se financian capacidades y se orientan procesos de desarrollo tecnológico.",
+        "Desde el punto de vista curricular, la asignatura permite situar la computación dentro de un marco social, político e institucional más amplio. Al finalizar el curso, se espera que el estudiante pueda reflexionar sobre soberanía tecnológica, transformación digital, políticas públicas, investigación académica, transferencia de conocimiento y desafíos éticos o estratégicos asociados al desarrollo de tecnologías informáticas."
+      ]
+    },
+    {
+      "unidad_curricular": "PRODUCCIÓN AUDIOVISUAL INTERACTIVA II",
+      "objetivo_curricular": [
+        "La unidad curricular tiene como objetivo profundizar en el diseño y desarrollo de experiencias audiovisuales interactivas, integrando recursos narrativos, visuales, sonoros, tecnológicos y de interacción. Se busca que el estudiante pueda comprender la producción audiovisual no solo como comunicación lineal, sino como una experiencia en la que el usuario participa, decide o modifica el recorrido.",
+        "En la currícula, esta materia aporta una perspectiva creativa y multidisciplinaria vinculada con medios digitales, interfaces, narrativa interactiva y producción tecnológica. Al finalizar el curso, se espera que el estudiante pueda conceptualizar propuestas interactivas, construir prototipos, evaluar decisiones de diseño, trabajar con herramientas digitales y articular criterios técnicos, estéticos y comunicacionales en un producto audiovisual."
+      ]
+    },
+    {
+      "unidad_curricular": "TUTORIAS ENTRE PARES 2",
+      "objetivo_curricular": [
+        "La unidad curricular tiene como objetivo profundizar la formación del estudiante como tutor par, fortaleciendo sus capacidades para acompañar procesos de aprendizaje, integración y permanencia de otros estudiantes. Se busca trabajar sobre estrategias de comunicación, planificación de encuentros, identificación de dificultades frecuentes, orientación académica y promoción de hábitos de estudio.",
+        "Desde el punto de vista curricular, la materia contribuye al desarrollo de habilidades transversales vinculadas a la colaboración, la empatía, la responsabilidad y la comunicación. Al finalizar el curso, se espera que el estudiante pueda participar en espacios de tutoría con mayor autonomía, diseñar actividades de apoyo, reflexionar sobre su rol y contribuir positivamente a la experiencia educativa de sus pares."
+      ]
+    },
+    {
+      "unidad_curricular": "TUTORIAS ENTRE PARES 1",
+      "objetivo_curricular": [
+        "La unidad curricular tiene como objetivo introducir al estudiante en la práctica de tutoría entre pares, brindando herramientas básicas para acompañar a otros estudiantes en su inserción académica y en el desarrollo de estrategias de aprendizaje. Se busca que el estudiante comprenda el rol del tutor, sus límites, sus responsabilidades y la importancia de una comunicación clara y respetuosa.",
+        "En la currícula, esta actividad aporta una dimensión formativa centrada en la colaboración y el compromiso con la comunidad estudiantil. Al finalizar el curso, se espera que el estudiante pueda apoyar procesos de orientación inicial, escuchar dificultades, derivar consultas cuando corresponda, organizar instancias de acompañamiento y reflexionar sobre el aprendizaje como una práctica colectiva."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+"""Semantic course recommendation API."""

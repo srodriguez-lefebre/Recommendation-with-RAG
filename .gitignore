@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+
+# Environments and secrets
+.venv/
+.env
+
+# Runtime
+*.log
+qdrant_storage/
+
+# Editors and OS
+.agents/
+.codex/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
