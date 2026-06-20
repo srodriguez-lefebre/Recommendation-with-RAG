@@ -5,7 +5,7 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 
 class Settings(BaseSettings):
     QDRANT_URL: str = "http://localhost:6333"
-    DEFAULT_COLLECTION_NAME: str = "objetivos_curriculares_fing"
+    DEFAULT_COLLECTION_NAME: str = "documents"
     DENSE_EMBEDDING_MODEL: str = (
         "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
     )

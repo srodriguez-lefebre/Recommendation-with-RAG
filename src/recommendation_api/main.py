@@ -5,6 +5,7 @@ from fastapi import APIRouter, FastAPI, File, Form, HTTPException, UploadFile
 
 from recommendation_api.models import (
     HealthResponse,
+    JsonMapping,
     LoadResponse,
     QueryRequest,
     RecommendationResponse,
@@ -18,8 +19,8 @@ from recommendation_api.qdrant_store import (
 from recommendation_api.service import load_json, recommend, search
 
 app = FastAPI(
-    title="Semantic Course Recommendation API",
-    description="Local semantic recommendation POC using FastEmbed and Qdrant.",
+    title="Generic Semantic Recommendation API",
+    description="Domain-independent semantic recommendation using FastEmbed and Qdrant.",
     version="0.1.0",
 )
 
@@ -54,14 +55,24 @@ def remove_collection(collection_name: str) -> dict[str, str | bool]:
 @data_router.post("/load-json", response_model=LoadResponse)
 def load_json_document(
     file: Annotated[UploadFile, File(description="JSON or JSONL file")],
-    collection: Annotated[str, Form(description="Target Qdrant collection")],
+    collection: Annotated[str, Form(description="Target Qdrant collection")] = "documents",
     source: Annotated[str | None, Form(description="Optional source label")] = None,
+    mapping: Annotated[
+        str | None,
+        Form(
+            description=(
+                "Optional JSON mapping with items_path, id_field, title_field, "
+                "content_fields and metadata_fields"
+            )
+        ),
+    ] = None,
 ) -> LoadResponse:
     if not file.filename or not file.filename.lower().endswith((".json", ".jsonl")):
         raise HTTPException(status_code=422, detail="Only JSON or JSONL files are accepted")
     source_name = source or Path(file.filename).stem
     try:
-        count = load_json(file.file.read(), collection, source_name)
+        mapping_config = JsonMapping.model_validate_json(mapping) if mapping else None
+        count = load_json(file.file.read(), collection, source_name, mapping_config)
     except ValueError as exc:
         raise HTTPException(status_code=422, detail=str(exc)) from exc
     except Exception as exc:

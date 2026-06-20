@@ -6,7 +6,8 @@ from typing import Any
 
 from recommendation_api.embeddings import embed_dense, embed_sparse
 from recommendation_api.models import (
-    MatterDocument,
+    DocumentRecord,
+    JsonMapping,
     RecommendationHit,
     RecommendationResponse,
     SearchHit,
@@ -15,18 +16,11 @@ from recommendation_api.qdrant_store import all_documents, hybrid_search, upsert
 
 STOPWORDS = {
     "algo",
-    "asignatura",
-    "carrera",
     "como",
-    "computacion",
     "con",
-    "curricular",
     "documento",
-    "estudiante",
-    "ingenieria",
-    "materia",
-    "objetivo",
-    "objetivos",
+    "elemento",
+    "items",
     "para",
     "parecidas",
     "parecido",
@@ -40,9 +34,9 @@ STOPWORDS = {
     "tema",
     "tiene",
     "tienen",
-    "unidad",
-    "universidad",
 }
+
+TITLE_KEYS = ("title", "name", "nombre", "label", "titulo", "id")
 
 
 def normalize(text: str) -> str:
@@ -68,23 +62,18 @@ def parse_json(raw: bytes) -> Any:
         return [json.loads(line) for line in text.splitlines() if line.strip()]
 
 
-def documents_from_json(data: Any, source: str) -> list[MatterDocument]:
-    if isinstance(data, dict) and isinstance(data.get("materias"), list):
-        career = _text(data.get("carrera")) or None
-        document_type = _text(data.get("tipo_documento")) or None
-        return [
-            _curriculum_document(item, source, career, document_type, position)
-            for position, item in enumerate(data["materias"])
-            if isinstance(item, dict)
-            and (_text(item.get("unidad_curricular")) or _text(item.get("objetivo_curricular")))
-        ]
-
-    records = data if isinstance(data, list) else [data]
-    return [
-        _generic_document(record, source, position)
-        for position, record in enumerate(records)
-        if _text(record)
-    ]
+def _value_at(value: Any, path: str | None) -> Any:
+    if not path:
+        return value
+    current = value
+    for part in path.split("."):
+        if isinstance(current, dict) and part in current:
+            current = current[part]
+        elif isinstance(current, list) and part.isdigit() and int(part) < len(current):
+            current = current[int(part)]
+        else:
+            return None
+    return current
 
 
 def _text(value: Any) -> str:
@@ -99,48 +88,91 @@ def _text(value: Any) -> str:
     return str(value)
 
 
-def _curriculum_document(
-    item: dict[str, Any],
-    source: str,
-    career: str | None,
-    document_type: str | None,
-    position: int,
-) -> MatterDocument:
-    name = _text(item.get("unidad_curricular")) or f"Materia {position + 1}"
-    objectives = _text(item.get("objetivo_curricular"))
-    content = "\n".join(filter(None, (f"Materia: {name}", objectives)))
-    identifier = str(uuid.uuid5(uuid.NAMESPACE_URL, f"{source}:{position}:{name}:{content[:300]}"))
-    return MatterDocument(
-        id=identifier,
-        name=name,
-        content=content,
-        source=source,
-        career=career,
-        document_type=document_type,
-        position=position,
-    )
+def _records(data: Any, mapping: JsonMapping) -> list[Any]:
+    if mapping.items_path:
+        selected = _value_at(data, mapping.items_path)
+        if not isinstance(selected, list):
+            raise ValueError(f"items_path '{mapping.items_path}' does not point to a JSON array")
+        return selected
+    if isinstance(data, list):
+        return data
+    if isinstance(data, dict):
+        arrays = [value for value in data.values() if isinstance(value, list)]
+        record_arrays = [value for value in arrays if not value or isinstance(value[0], dict)]
+        if len(record_arrays) == 1:
+            return record_arrays[0]
+        if len(record_arrays) > 1:
+            raise ValueError("Multiple arrays found; provide mapping.items_path")
+        return [data]
+    return [data]
 
 
-def _generic_document(record: Any, source: str, position: int) -> MatterDocument:
-    content = _text(record)
-    name = f"Record {position + 1}"
+def _first_title(record: Any, mapping: JsonMapping, position: int) -> str:
+    if mapping.title_field:
+        title = _text(_value_at(record, mapping.title_field))
+        if title:
+            return title
     if isinstance(record, dict):
-        for key in ("title", "name", "nombre", "unidad_curricular", "id"):
-            if record.get(key):
-                name = _text(record[key])
-                break
-    identifier = str(uuid.uuid5(uuid.NAMESPACE_URL, f"{source}:{position}:{name}:{content[:300]}"))
-    return MatterDocument(
-        id=identifier,
-        name=name,
-        content=content,
-        source=source,
-        position=position,
-    )
+        for key in TITLE_KEYS:
+            title = _text(record.get(key))
+            if title:
+                return title
+    return f"Item {position + 1}"
 
 
-def load_json(raw: bytes, collection_name: str, source: str) -> int:
-    documents = documents_from_json(parse_json(raw), source)
+def _content(record: Any, mapping: JsonMapping, title: str) -> str:
+    if not mapping.content_fields:
+        return _text(record)
+    sections = [f"Title: {title}"]
+    for field in mapping.content_fields:
+        value = _text(_value_at(record, field))
+        if value:
+            sections.append(f"{field}: {value}")
+    if len(sections) == 1:
+        raise ValueError("None of mapping.content_fields were found in a record")
+    return "\n".join(sections)
+
+
+def _metadata(record: Any, mapping: JsonMapping) -> dict[str, Any]:
+    return {
+        field: value
+        for field in mapping.metadata_fields
+        if (value := _value_at(record, field)) is not None
+    }
+
+
+def documents_from_json(
+    data: Any, source: str, mapping: JsonMapping | None = None
+) -> list[DocumentRecord]:
+    mapping = mapping or JsonMapping()
+    documents: list[DocumentRecord] = []
+    for position, record in enumerate(_records(data, mapping)):
+        title = _first_title(record, mapping, position)
+        content = _content(record, mapping, title)
+        if not content:
+            continue
+        explicit_id = _text(_value_at(record, mapping.id_field)) if mapping.id_field else ""
+        identity = explicit_id or f"{position}:{title}:{content[:300]}"
+        identifier = str(
+            uuid.uuid5(uuid.NAMESPACE_URL, f"{source}:{identity}")
+        )
+        documents.append(
+            DocumentRecord(
+                id=identifier,
+                title=title,
+                content=content,
+                source=source,
+                metadata=_metadata(record, mapping),
+                position=position,
+            )
+        )
+    return documents
+
+
+def load_json(
+    raw: bytes, collection_name: str, source: str, mapping: JsonMapping | None = None
+) -> int:
+    documents = documents_from_json(parse_json(raw), source, mapping)
     if not documents:
         raise ValueError("No JSON records could be converted to searchable documents")
     texts = [document.content for document in documents]
@@ -156,16 +188,16 @@ def search(question: str, collection_name: str, limit: int) -> list[SearchHit]:
     )
 
 
-def find_subject(query: str, documents: list[MatterDocument]) -> MatterDocument | None:
+def find_item(query: str, documents: list[DocumentRecord]) -> DocumentRecord | None:
     query_terms = set(tokens(query))
     normalized_query = normalize(query)
-    best: tuple[float, MatterDocument] | None = None
+    best: tuple[float, DocumentRecord] | None = None
 
     for document in documents:
-        title_terms = set(tokens(document.name))
+        title_terms = set(tokens(document.title))
         if not title_terms:
             continue
-        normalized_title = normalize(document.name)
+        normalized_title = normalize(document.title)
         if normalized_title == normalized_query:
             return document
         overlap = len(query_terms & title_terms)
@@ -189,29 +221,29 @@ def shared_terms(left: str, right: str, limit: int = 5) -> list[str]:
     return result
 
 
-def justification(query: str, context: str, subject: str | None, hit: SearchHit) -> str:
+def justification(query: str, context: str, item: str | None, hit: SearchHit) -> str:
     shared = shared_terms(context, hit.content)
-    if shared and subject:
+    if shared and item:
         terms = ", ".join(shared)
-        return f"Similar a {subject} por cercania semantica y terminos compartidos: {terms}."
+        return f"Similar a {item} por cercania semantica y terminos compartidos: {terms}."
     if shared:
         terms = ", ".join(shared)
-        return f"Relacionada con la consulta por terminos presentes en el programa: {terms}."
-    if subject:
-        return f"Similar a {subject} por cercania semantica entre los objetivos curriculares."
-    return f"Relacionada semanticamente con la consulta: {query}."
+        return f"Relacionado con la consulta por terminos presentes en el contenido: {terms}."
+    if item:
+        return f"Similar a {item} por cercania semantica entre sus contenidos."
+    return f"Relacionado semanticamente con la consulta: {query}."
 
 
 def ranking_score(context: str, hit: SearchHit) -> float:
     context_terms = set(tokens(context))
     shared_content = len(context_terms & set(tokens(hit.content)))
-    shared_title = len(context_terms & set(tokens(hit.name)))
+    shared_title = len(context_terms & set(tokens(hit.title)))
     return hit.score + min(shared_content * 0.015, 0.25) + min(shared_title * 0.05, 0.2)
 
 
 def recommend(question: str, collection_name: str, limit: int) -> RecommendationResponse:
     documents = all_documents(collection_name)
-    matched = find_subject(question, documents)
+    matched = find_item(question, documents)
     context = matched.content if matched else question
     candidates = search(context, collection_name, max(50, limit + 10))
 
@@ -219,7 +251,7 @@ def recommend(question: str, collection_name: str, limit: int) -> Recommendation
         RecommendationHit(
             **hit.model_dump(),
             ranking_score=ranking_score(context, hit),
-            justification=justification(question, context, matched.name if matched else None, hit),
+            justification=justification(question, context, matched.title if matched else None, hit),
         )
         for hit in candidates
         if not matched or hit.id != matched.id
@@ -229,7 +261,7 @@ def recommend(question: str, collection_name: str, limit: int) -> Recommendation
     return RecommendationResponse(
         query=question,
         collection=collection_name,
-        matched_subject=matched.name if matched else None,
-        mode="subject" if matched else "free_text",
+        matched_item=matched.title if matched else None,
+        mode="item" if matched else "free_text",
         results=ranked[:limit],
     )

@@ -1,0 +1,34 @@
+{
+  "catalog": {
+    "items": [
+      {
+        "sku": "audio-001",
+        "name": "Aurora Headphones",
+        "description": "Wireless over-ear headphones with active noise cancellation and long battery life.",
+        "category": "audio",
+        "tags": ["wireless", "travel", "noise cancellation"]
+      },
+      {
+        "sku": "audio-002",
+        "name": "Quiet Buds",
+        "description": "Compact wireless earbuds designed for commuting and calls in noisy places.",
+        "category": "audio",
+        "tags": ["portable", "travel", "microphone"]
+      },
+      {
+        "sku": "office-001",
+        "name": "Focus Keyboard",
+        "description": "Low-profile mechanical keyboard for comfortable writing and programming.",
+        "category": "office",
+        "tags": ["productivity", "typing", "mechanical"]
+      },
+      {
+        "sku": "outdoor-001",
+        "name": "Trail Speaker",
+        "description": "Portable waterproof Bluetooth speaker for outdoor activities.",
+        "category": "audio",
+        "tags": ["portable", "waterproof", "outdoor"]
+      }
+    ]
+  }
+}

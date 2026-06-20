@@ -1,39 +1,68 @@
-from recommendation_api.service import documents_from_json, find_subject, normalize
+import pytest
+
+from recommendation_api.models import JsonMapping
+from recommendation_api.service import documents_from_json, find_item, normalize
 
 
 def sample_data() -> dict:
     return {
-        "carrera": "Ingenieria en Computacion",
-        "tipo_documento": "Objetivos curriculares",
-        "materias": [
-            {
-                "unidad_curricular": "FUNDAMENTOS DE BASES DE DATOS",
-                "objetivo_curricular": ["Modelado relacional, SQL y transacciones."],
-            },
-            {
-                "unidad_curricular": "APRENDIZAJE AUTOMATICO",
-                "objetivo_curricular": ["Modelos predictivos y aprendizaje a partir de datos."],
-            },
-        ],
+        "catalog": {
+            "items": [
+                {
+                    "sku": "audio-001",
+                    "name": "Aurora Headphones",
+                    "description": "Wireless audio with active noise cancellation.",
+                    "category": "audio",
+                },
+                {
+                    "sku": "office-001",
+                    "name": "Focus Keyboard",
+                    "description": "Mechanical keyboard for writing and programming.",
+                    "category": "office",
+                },
+            ]
+        }
     }
 
 
-def test_curriculum_json_becomes_one_document_per_subject() -> None:
-    documents = documents_from_json(sample_data(), "test")
+def mapping() -> JsonMapping:
+    return JsonMapping(
+        items_path="catalog.items",
+        id_field="sku",
+        title_field="name",
+        content_fields=["description", "category"],
+        metadata_fields=["sku", "category"],
+    )
+
+
+def test_mapping_converts_nested_json_to_documents() -> None:
+    documents = documents_from_json(sample_data(), "test", mapping())
 
     assert len(documents) == 2
-    assert documents[0].name == "FUNDAMENTOS DE BASES DE DATOS"
-    assert "SQL" in documents[0].content
+    assert documents[0].title == "Aurora Headphones"
+    assert "noise cancellation" in documents[0].content
+    assert documents[0].metadata == {"sku": "audio-001", "category": "audio"}
 
 
-def test_subject_is_detected_inside_natural_language_query() -> None:
-    documents = documents_from_json(sample_data(), "test")
+def test_item_is_detected_inside_natural_language_query() -> None:
+    documents = documents_from_json(sample_data(), "test", mapping())
 
-    match = find_subject("Me gusto Bases de Datos", documents)
+    match = find_item("Show me products similar to Aurora Headphones", documents)
 
     assert match is not None
-    assert match.name == "FUNDAMENTOS DE BASES DE DATOS"
+    assert match.title == "Aurora Headphones"
+
+
+def test_single_array_is_detected_without_mapping() -> None:
+    documents = documents_from_json({"records": [{"name": "One"}, {"name": "Two"}]}, "test")
+
+    assert [document.title for document in documents] == ["One", "Two"]
+
+
+def test_ambiguous_arrays_require_items_path() -> None:
+    with pytest.raises(ValueError, match="Multiple arrays"):
+        documents_from_json({"first": [], "second": []}, "test")
 
 
 def test_normalize_removes_accents_and_case() -> None:
-    assert normalize("Programacion y Lógica") == "programacion y logica"
+    assert normalize("Recomendacion Semantica") == "recomendacion semantica"

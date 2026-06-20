@@ -12,7 +12,7 @@ from qdrant_client.models import (
     VectorParams,
 )
 
-from recommendation_api.models import MatterDocument, SearchHit
+from recommendation_api.models import DocumentRecord, SearchHit
 from recommendation_api.settings import get_settings
 
 
@@ -52,7 +52,7 @@ def ensure_collection(collection_name: str, vector_size: int) -> None:
 
 def upsert_documents(
     collection_name: str,
-    documents: list[MatterDocument],
+    documents: list[DocumentRecord],
     dense_vectors: list[list[float]],
     sparse_vectors: list[tuple[list[int], list[float]]],
 ) -> int:
@@ -102,17 +102,17 @@ def hybrid_search(
         with_payload=True,
     )
     return [
-        SearchHit(**MatterDocument.model_validate(point.payload).model_dump(), score=point.score)
+        SearchHit(**DocumentRecord.model_validate(point.payload).model_dump(), score=point.score)
         for point in response.points
         if point.payload
     ]
 
 
-def all_documents(collection_name: str) -> list[MatterDocument]:
+def all_documents(collection_name: str) -> list[DocumentRecord]:
     if not client().collection_exists(collection_name):
         raise ValueError(f"Collection '{collection_name}' does not exist")
 
-    documents: list[MatterDocument] = []
+    documents: list[DocumentRecord] = []
     offset = None
     while True:
         points, offset = client().scroll(
@@ -123,7 +123,7 @@ def all_documents(collection_name: str) -> list[MatterDocument]:
             with_vectors=False,
         )
         documents.extend(
-            MatterDocument.model_validate(point.payload) for point in points if point.payload
+            DocumentRecord.model_validate(point.payload) for point in points if point.payload
         )
         if offset is None:
             break

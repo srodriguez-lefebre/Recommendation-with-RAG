@@ -1,7 +1,7 @@
 [project]
 name = "recommendation-with-rag"
 version = "0.1.0"
-description = "Semantic course recommendation POC using local embeddings and Qdrant"
+description = "Generic semantic recommendation engine using local embeddings and Qdrant"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [

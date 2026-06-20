@@ -1,0 +1,7 @@
+{
+  "items_path": "catalog.items",
+  "id_field": "sku",
+  "title_field": "name",
+  "content_fields": ["description", "category", "tags"],
+  "metadata_fields": ["sku", "category"]
+}

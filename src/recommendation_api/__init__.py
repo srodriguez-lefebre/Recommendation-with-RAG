@@ -1,1 +1,1 @@
-"""Semantic course recommendation API."""
+"""Generic semantic recommendation API."""
